@@ -29,6 +29,8 @@ What works:
 - Give each agent its own directory, so an interrupted run leaves usable partial work and resuming is cheap.
 - Check `free` before fanning out, not after.
 
+A cap on parallelism is a rule, and one runaway process is enough to break it. Give every user service a memory ceiling as well, so a single dev server cannot take the machine, and check which process the OOM killer would pick first. On this box it was the agents. See [postmortem 07](../postmortems/07-a-dev-server-took-the-machine-and-the-agents-died-first.md).
+
 ## One sign-in, held by one process
 
 Several agent CLIs each holding a copy of a rotating refresh token will invalidate each other, and sessions get logged out at random. One local process should own the sign-in and the others should go through it. See [mcp-token-relay](https://github.com/direksethi/mcp-token-relay).
