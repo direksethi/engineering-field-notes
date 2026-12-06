@@ -18,6 +18,7 @@ Written by [Direk Sethi](https://direksethi.com).
 | 06 | [Sessions dropped every fifteen minutes](postmortems/06-sessions-dropped-every-fifteen-minutes.md) | A bug with a period equal to a configured lifetime is that lifetime. |
 | 07 | [A dev server took the whole machine, and the agents died first](postmortems/07-a-dev-server-took-the-machine-and-the-agents-died-first.md) | The first process the OOM killer takes is the one with the worst score, not the most memory. |
 | 08 | [Refreshed tokens kept a dead session](postmortems/08-refreshed-tokens-kept-a-dead-session.md) | A sign-in lives as long as the shortest thing it is bound to. |
+| 09 | [The deploy uploaded more than the build](postmortems/09-the-deploy-uploaded-more-than-the-build.md) | Deployed and working says nothing about what was uploaded. List the files. |
 
 ## Notes
 
@@ -43,7 +44,7 @@ Written by [Direk Sethi](https://direksethi.com).
 
 ## Recurring themes
 
-- **The failing component is usually the victim.** Six of the eight postmortems started with a correct observation and a wrong suspect.
+- **The failing component is usually the victim.** Six of the nine postmortems started with a correct observation and a wrong suspect.
 - **Defaults nobody chose.** Pool sizes, cache lifetimes, prefetch rules and build triggers were all defaults, so none of them appeared in a review.
 - **Shared things fail together.** One database instance, one credit balance and one refresh token each turned a local problem into a platform problem.
 - **Agents change the numbers.** Limits and workflows designed around human commit rates and human session counts need to be re-derived.
