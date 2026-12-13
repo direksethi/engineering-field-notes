@@ -30,6 +30,9 @@ Written by [Direk Sethi](https://direksethi.com).
 - [A deployment can be blocked by the commit author, silently](notes/vercel-deploy-blocked-by-commit-author.md)
 - [Cutting build minutes in a monorepo that agents push to](notes/cutting-ci-build-minutes-in-a-monorepo.md)
 
+**Cloudflare Workers**
+- [A Worker deployed cleanly and threw "Module not found" on the first request](notes/workers-data-modules-missing-after-a-clean-build.md)
+
 **Security and auth**
 - [Rotating an encryption key that you cannot read](notes/rotating-a-secret-you-cannot-read.md)
 - [Do not cache the revocation check to make a page faster](notes/auth-do-not-cache-the-revocation-check.md)
